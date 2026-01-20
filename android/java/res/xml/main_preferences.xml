@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2015 The Chromium Authors. All rights reserved.
+     Use of this source code is governed by a BSD-style license that can be
+     found in the LICENSE file. -->
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orderingFromXml="false">
+
+    <com.manga.browser.browser.preferences.SignInPreference
+        android:key="sign_in"
+        android:order="0"
+        android:title="@string/sign_in_to_chrome" android:visibility="gone"/>
+
+    <com.manga.browser.browser.preferences.ChromePreferenceCategory
+        android:key="basics_section"
+        android:order="1"
+        android:title="@string/prefs_section_basics"/>
+    <com.manga.browser.browser.preferences.ChromeBasePreference
+        android:fragment="com.manga.browser.browser.preferences.SearchEnginePreference"
+        android:key="search_engine"
+        android:order="2"
+        android:title="@string/prefs_search_engine"/>
+    <com.manga.browser.browser.preferences.ChromeBasePreference
+        android:fragment="com.manga.browser.browser.preferences.autofill.AutofillAndPaymentsPreferences"
+        android:key="autofill_settings"
+        android:order="3"
+        android:title="@string/prefs_autofill_and_payments"/>
+    <com.manga.browser.browser.preferences.ChromeBasePreference
+        android:fragment="com.manga.browser.browser.preferences.password.SavePasswordsPreferences"
+        android:key="saved_passwords"
+        android:order="4"
+        android:title="@string/prefs_saved_passwords_title"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.NotificationsPreferences"
+        android:key="notifications"
+        android:order="5"
+        android:title="@string/prefs_notifications"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.ContextualSuggestionsPreference"
+        android:key="contextual_suggestions"
+        android:order="6"
+        android:title="@string/prefs_contextual_suggestions"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.HomepagePreferences"
+        android:key="homepage"
+        android:order="7"
+        android:title="@string/options_homepage_title"/>
+    <com.manga.browser.browser.preferences.ChromePreferenceCategory
+        android:key="appearance_section"
+        android:order="8"
+        android:title="@string/appearance_preferences"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.AppearancePreference"
+        android:key="appearance"
+        android:order="9"
+        android:title="@string/appearance_preferences_themes"/>
+    <com.manga.browser.browser.preferences.ChromePreferenceCategory
+        android:key="advanced_section"
+        android:order="10"
+        android:title="@string/prefs_section_advanced"/>
+    <com.manga.browser.browser.preferences.website.SiteSettingsPreference
+        android:fragment="com.manga.browser.browser.preferences.website.SingleCategoryPreferences"
+        android:key="ads"
+        android:order="11" />
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.privacy.PrivacyPreferences"
+        android:key="privacy"
+        android:order="12"
+        android:title="@string/prefs_privacy"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.AccessibilityPreferences"
+        android:key="accessibility"
+        android:order="13"
+        android:title="@string/prefs_accessibility"/>
+    <com.manga.browser.browser.preferences.ChromeBasePreference
+        android:fragment="com.manga.browser.browser.preferences.download.DownloadPreferences"
+        android:key="downloads"
+        android:order="14"
+        android:title="@string/menu_downloads"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.website.SiteSettingsPreferences"
+        android:key="content_settings"
+        android:order="15"
+        android:title="@string/prefs_site_settings"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.languages.LanguagesPreferences"
+        android:key="languages"
+        android:order="16"
+        android:title="@string/prefs_languages"/>
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.TranslatorPreference"
+        android:key="translator"
+        android:order="17"
+        android:title="@string/preferences_translator"/>
+<!--
+    <com.manga.browser.browser.preferences.ChromeBasePreference
+        android:fragment="com.manga.browser.browser.preferences.datareduction.DataReductionPreferences"
+        android:key="data_reduction"
+        android:order="13"
+        android:title="@string/data_reduction_title" android:visibility="gone"/>
+-->
+    <com.manga.browser.browser.preferences.ChromePreference
+        android:fragment="com.manga.browser.browser.preferences.AboutChromePreferences"
+        android:key="about_chrome"
+        android:order="18"
+        android:title="@string/prefs_about_chrome"/>
+
+</PreferenceScreen>
